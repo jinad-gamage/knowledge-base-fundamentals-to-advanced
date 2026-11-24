@@ -1,0 +1,17 @@
+{
+  "id": "DEVOPS-001",
+  "title": "Production Deployment Procedure",
+  "category": "DevOps",
+  "content": "Production deployments must be executed through the CI/CD pipeline. All automated tests must pass before deployment. Production releases require approval from the responsible technical lead.",
+  "tags": [
+    "deployment",
+    "ci/cd",
+    "production",
+    "approval"
+  ],
+  "source": "DevOps Handbook",
+  "owner": "DevOps Team",
+  "version": "1.0",
+  "status": "published",
+  "last_updated": "2026-11-03"
+}

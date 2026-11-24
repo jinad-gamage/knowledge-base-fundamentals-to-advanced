@@ -1,0 +1,17 @@
+{
+  "id": "HR-001",
+  "title": "Annual Leave Policy",
+  "category": "Human Resources",
+  "content": "Permanent employees are entitled to 20 annual leave days per calendar year. Leave requests must be submitted through the HR portal and approved by the employee's manager.",
+  "tags": [
+    "leave",
+    "employee",
+    "policy",
+    "annual leave"
+  ],
+  "source": "Employee Handbook",
+  "owner": "HR Department",
+  "version": "1.0",
+  "status": "published",
+  "last_updated": "2026-11-01"
+}

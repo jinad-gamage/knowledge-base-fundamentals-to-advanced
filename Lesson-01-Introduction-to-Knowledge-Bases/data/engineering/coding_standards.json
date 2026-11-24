@@ -1,0 +1,17 @@
+{
+  "id": "ENG-001",
+  "title": "Software Development Coding Standards",
+  "category": "Engineering",
+  "content": "All developers must follow the organization's coding conventions. Code changes must be reviewed through pull requests. Unit tests must be added for critical business logic before merging changes.",
+  "tags": [
+    "coding",
+    "development",
+    "testing",
+    "code review"
+  ],
+  "source": "Engineering Handbook",
+  "owner": "Engineering Team",
+  "version": "1.0",
+  "status": "published",
+  "last_updated": "2026-11-02"
+}

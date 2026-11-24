@@ -1,0 +1,78 @@
+{
+    "name": "Company Knowledge Base",
+    "description": "Centralized organizational knowledge",
+    "schema_version": "1.0",
+    "generated_at": "2026-11-24T08:03:25.191018+00:00",
+    "statistics": {
+        "total_articles": 3,
+        "published_articles": 3,
+        "total_categories": 3
+    },
+    "categories": {
+        "DevOps": [
+            "DEVOPS-001"
+        ],
+        "Engineering": [
+            "ENG-001"
+        ],
+        "Human Resources": [
+            "HR-001"
+        ]
+    },
+    "articles": [
+        {
+            "id": "DEVOPS-001",
+            "title": "Production Deployment Procedure",
+            "category": "DevOps",
+            "content": "Production deployments must be executed through the CI/CD pipeline. All automated tests must pass before deployment. Production releases require approval from the responsible technical lead.",
+            "tags": [
+                "deployment",
+                "ci/cd",
+                "production",
+                "approval"
+            ],
+            "source": "DevOps Handbook",
+            "owner": "DevOps Team",
+            "version": "1.0",
+            "status": "published",
+            "last_updated": "2026-11-03",
+            "file_path": "data/devops/deployment_guide.json"
+        },
+        {
+            "id": "ENG-001",
+            "title": "Software Development Coding Standards",
+            "category": "Engineering",
+            "content": "All developers must follow the organization's coding conventions. Code changes must be reviewed through pull requests. Unit tests must be added for critical business logic before merging changes.",
+            "tags": [
+                "coding",
+                "development",
+                "testing",
+                "code review"
+            ],
+            "source": "Engineering Handbook",
+            "owner": "Engineering Team",
+            "version": "1.0",
+            "status": "published",
+            "last_updated": "2026-11-02",
+            "file_path": "data/engineering/coding_standards.json"
+        },
+        {
+            "id": "HR-001",
+            "title": "Annual Leave Policy",
+            "category": "Human Resources",
+            "content": "Permanent employees are entitled to 20 annual leave days per calendar year. Leave requests must be submitted through the HR portal and approved by the employee's manager.",
+            "tags": [
+                "leave",
+                "employee",
+                "policy",
+                "annual leave"
+            ],
+            "source": "Employee Handbook",
+            "owner": "HR Department",
+            "version": "1.0",
+            "status": "published",
+            "last_updated": "2026-11-01",
+            "file_path": "data/hr/annual_leave.json"
+        }
+    ]
+}
