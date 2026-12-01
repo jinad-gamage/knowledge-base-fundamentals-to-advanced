@@ -1,0 +1,11 @@
+{
+  "id": "HR-002",
+  "title": "Employee Benefits",
+  "category": "HR",
+  "tags": ["benefits", "employee", "health insurance"],
+  "source": "Employee Benefits Handbook",
+  "owner": "HR Department",
+  "version": "1.0",
+  "status": "published",
+  "last_updated": "2026-12-01"
+}

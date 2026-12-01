@@ -1,0 +1,131 @@
+{
+    "name": "Company Knowledge Base",
+    "description": "Centralized organizational knowledge",
+    "schema_version": "2.0",
+    "generated_at": "2026-12-01T03:35:27.244552+00:00",
+    "statistics": {
+        "total_articles": 5,
+        "published_articles": 5,
+        "total_categories": 4
+    },
+    "categories": {
+        "DevOps": [
+            "DEVOPS-001"
+        ],
+        "Engineering": [
+            "ENG-001"
+        ],
+        "Human Resources": [
+            "HR-001",
+            "HR-002"
+        ],
+        "Security": [
+            "SEC-001"
+        ]
+    },
+    "articles": [
+        {
+            "id": "DEVOPS-001",
+            "title": "Production Deployment Procedure",
+            "category": "DevOps",
+            "content": "Production deployments must be executed through the CI/CD pipeline. All automated tests must pass before deployment. Production releases require approval from the responsible technical lead.",
+            "source": "DevOps Handbook",
+            "owner": "DevOps Team",
+            "version": "1.0",
+            "status": "published",
+            "last_updated": "2026-11-03",
+            "file_path": "Lesson-01-Introduction-to-Knowledge-Bases/data/devops/deployment_guide.json",
+            "source_type": "json",
+            "content_hash": "ab759b2acb5aa3b65093d41c2a5481dc4308953c2b23f113591df611b4b419c0",
+            "metadata_hash": "b3f9837c287d4045023a406df0194a15f14a2b125f23e1b78606a92f97118295",
+            "tags": [
+                "approval",
+                "ci/cd",
+                "deployment",
+                "production"
+            ]
+        },
+        {
+            "id": "ENG-001",
+            "title": "Software Development Coding Standards",
+            "category": "Engineering",
+            "content": "All developers must follow the organization's coding conventions. Code changes must be reviewed through pull requests. Unit tests must be added for critical business logic before merging changes.",
+            "source": "Engineering Handbook",
+            "owner": "Engineering Team",
+            "version": "1.0",
+            "status": "published",
+            "last_updated": "2026-11-02",
+            "file_path": "Lesson-01-Introduction-to-Knowledge-Bases/data/engineering/coding_standards.json",
+            "source_type": "json",
+            "content_hash": "5dd658f4f303dfa8da3fa6f491f1c702f986612f576b8b0a242c01ea9d31fcdd",
+            "metadata_hash": "51932668b198c0bdf63f2189d7205d9d96cfdccd4ae3628d1d3e3e59122262d4",
+            "tags": [
+                "code review",
+                "coding",
+                "development",
+                "testing"
+            ]
+        },
+        {
+            "id": "HR-001",
+            "title": "Annual Leave Policy",
+            "category": "Human Resources",
+            "content": "Permanent employees are entitled to 20 annual leave days per calendar year. Leave requests must be submitted through the HR portal and approved by the employee's manager.",
+            "source": "Employee Handbook",
+            "owner": "HR Department",
+            "version": "1.0",
+            "status": "published",
+            "last_updated": "2026-11-01",
+            "file_path": "Lesson-01-Introduction-to-Knowledge-Bases/data/hr/annual_leave.json",
+            "source_type": "json",
+            "content_hash": "8468917e91f02d3da0eab8f8a424edd786a49146bab0bd3a7f78258402297330",
+            "metadata_hash": "40f5d6b8c7ea9f4abeff547759c73e7838fac3227f54163f2e4205292a904394",
+            "tags": [
+                "annual leave",
+                "employee",
+                "leave",
+                "policy"
+            ]
+        },
+        {
+            "id": "HR-002",
+            "title": "Employee Benefits",
+            "category": "Human Resources",
+            "content": "Employee Benefits\n\nEligible employees receive company-sponsored health insurance.\n\nEmployees can request professional development support through the HR portal.\n\nContact the HR Department for eligibility details and enrollment assistance.",
+            "source": "Employee Benefits Handbook",
+            "owner": "HR Department",
+            "version": "1.0",
+            "status": "published",
+            "last_updated": "2026-12-01",
+            "file_path": "Lesson-02-Knowledge-Collection-Representation-Storage/data/hr/employee_benefits.pdf",
+            "source_type": "pdf",
+            "content_hash": "b5b1441c4793ec181f41f772a9344f4dd32fed4bc97b5b263401268d87185c59",
+            "metadata_hash": "cbdc469df150327adcb07285102557eb0565bc79bff8e7334be3ec6ed561e81e",
+            "tags": [
+                "benefits",
+                "employee",
+                "health insurance"
+            ]
+        },
+        {
+            "id": "SEC-001",
+            "title": "Password Policy",
+            "category": "Security",
+            "content": "Password Policy\n\nUse a unique password for each company account. Store passwords in the approved company password manager.\n\nEnable multi-factor authentication where available. Never share passwords or verification codes.\n\nReport suspected account compromise to the Security Team immediately.",
+            "source": "Information Security Handbook",
+            "owner": "Security Team",
+            "version": "1.0",
+            "status": "published",
+            "last_updated": "2026-12-01",
+            "file_path": "Lesson-02-Knowledge-Collection-Representation-Storage/data/security/password_policy.txt",
+            "source_type": "txt",
+            "content_hash": "64c4029c53fbc3ad2b8105f9ec08a2649d57370277cbbd3338ab22bac1f743ce",
+            "metadata_hash": "185cd417bbb5c9413cdab38e54ee3626ca4bb522d574bca4e89323f7912d95c1",
+            "tags": [
+                "authentication",
+                "password",
+                "security"
+            ]
+        }
+    ]
+}
