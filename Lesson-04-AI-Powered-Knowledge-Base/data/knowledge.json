@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ENG-001",
+    "title": "Payment Service Architecture",
+    "category": "Engineering",
+    "content": "The Payment Service is a Spring Boot microservice maintained by the Backend Team. It uses PostgreSQL to store transaction records and depends on the Authentication Service."
+  },
+  {
+    "id": "ENG-002",
+    "title": "Authentication Service",
+    "category": "Engineering",
+    "content": "The Authentication Service validates user access tokens and is maintained by the Security Team."
+  },
+  {
+    "id": "DEVOPS-001",
+    "title": "Payment Service Deployment",
+    "category": "DevOps",
+    "content": "The Payment Service is deployed through a Jenkins Pipeline. Docker is used to package the application."
+  },
+  {
+    "id": "OPS-001",
+    "title": "Payment Service Troubleshooting",
+    "category": "Operations",
+    "content": "If the Payment Service fails, check application logs, PostgreSQL connectivity, and Authentication Service availability. Escalate unresolved incidents to the Backend Team."
+  },
+  {
+    "id": "ORG-001",
+    "title": "Engineering Team Structure",
+    "category": "Organization",
+    "content": "The Backend Team is managed by the Engineering Manager. The Engineering Manager reports to the CTO."
+  },
+  {
+    "id": "SEC-001",
+    "title": "Database Security Policy",
+    "category": "Security",
+    "content": "Database credentials must be stored securely and must not be committed to source code repositories."
+  }
+]

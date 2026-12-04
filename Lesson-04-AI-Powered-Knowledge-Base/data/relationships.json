@@ -1,0 +1,50 @@
+[
+  {
+    "subject": "Payment Service",
+    "predicate": "USES",
+    "object": "PostgreSQL",
+    "source_id": "ENG-001"
+  },
+  {
+    "subject": "Payment Service",
+    "predicate": "MAINTAINED_BY",
+    "object": "Backend Team",
+    "source_id": "ENG-001"
+  },
+  {
+    "subject": "Payment Service",
+    "predicate": "DEPENDS_ON",
+    "object": "Authentication Service",
+    "source_id": "ENG-001"
+  },
+  {
+    "subject": "Authentication Service",
+    "predicate": "MAINTAINED_BY",
+    "object": "Security Team",
+    "source_id": "ENG-002"
+  },
+  {
+    "subject": "Payment Service",
+    "predicate": "DEPLOYED_BY",
+    "object": "Jenkins Pipeline",
+    "source_id": "DEVOPS-001"
+  },
+  {
+    "subject": "Payment Service",
+    "predicate": "PACKAGED_WITH",
+    "object": "Docker",
+    "source_id": "DEVOPS-001"
+  },
+  {
+    "subject": "Backend Team",
+    "predicate": "MANAGED_BY",
+    "object": "Engineering Manager",
+    "source_id": "ORG-001"
+  },
+  {
+    "subject": "Engineering Manager",
+    "predicate": "REPORTS_TO",
+    "object": "CTO",
+    "source_id": "ORG-001"
+  }
+]
