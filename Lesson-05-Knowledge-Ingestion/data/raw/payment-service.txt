@@ -1,0 +1,12 @@
+Payment Service Architecture
+
+The Payment Service is a microservice developed
+using Spring Boot.
+
+The Payment Service uses PostgreSQL for persistent
+storage.
+
+The Payment Service is maintained by the Backend Team.
+
+The Payment Service depends on the Authentication
+Service for user authentication.

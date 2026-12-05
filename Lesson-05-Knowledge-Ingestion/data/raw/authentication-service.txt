@@ -1,0 +1,11 @@
+Authentication Service Architecture
+
+The Authentication Service is developed using Node.js.
+
+The Authentication Service uses Redis for session
+management.
+
+The Authentication Service is maintained by the
+Security Team.
+
+The Backend Team is managed by the Engineering Manager.
